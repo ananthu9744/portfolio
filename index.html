@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>Portfolio — Your Name</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+<!-- ── Cursor ── -->
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+
+<!-- ── Scroll progress bar ── -->
+<div id="progress"></div>
+
+<!-- ── Particle canvas ── -->
+<canvas id="particle-canvas"></canvas>
+
+
+<!-- ══════════════════════════════════════
+     NAV
+══════════════════════════════════════ -->
+<nav>
+  <div class="nav-logo" data-text="YN.">ANANTHU.S</div>
+
+  <ul class="nav-links">
+    <li><a href="#home"    class="active">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#tech">Tech Stack</a></li>
+    <li><a href="#contact">Reach Me</a></li>
+  </ul>
+
+  <button class="hamburger" aria-label="Toggle menu" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home"    onclick="closeMenu()">Home</a>
+  <a href="#about"   onclick="closeMenu()">About</a>
+  <a href="#tech"    onclick="closeMenu()">Tech Stack</a>
+  <a href="#contact" onclick="closeMenu()">Reach Me</a>
+</div>
+
+
+<!-- ══════════════════════════════════════
+     HOME
+══════════════════════════════════════ -->
+<section id="home">
+  <div class="home-grid">
+
+    <!-- Text -->
+    <div class="home-text">
+      <p class="home-index"></p>
+
+      <h1 class="home-name">
+        <span class="glitch" data-text="YOUR">ANANTHU.S</span><br/>
+      </h1>
+
+      <div class="home-role">
+        <span id="typewriter-text"></span><span class="cursor-blink"></span>
+      </div>
+
+      <p class="home-bio">
+        A developer who writes clean code, solves real problems,
+        and occasionally argues with semicolons. Passionate about
+        building things that are fast, precise, and beautiful.
+      </p>
+
+      <div class="home-btns">
+        <a href="#contact" class="btn-fill"><span>Reach Me</span> <span>→</span></a>
+        <a href="#tech"    class="btn-outline">Tech Stack</a>
+      </div>
+    </div>
+
+    <!-- Profile -->
+    <div class="profile-col">
+      <div class="profile-frame">
+        <div class="brk tl"></div>
+        <div class="brk tr"></div>
+        <div class="brk bl"></div>
+        <div class="brk br"></div>
+        <div class="scan"></div>
+
+        <!--
+          TO ADD YOUR PHOTO replace the div below with:
+          <img src="photo.jpg" alt="Your Name" class="profile-img"/>
+        -->
+        <div class="profile-placeholder">
+            <img src="cultured.jpg" alt="Ananthu S" class="profile-img"/>
+          <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48"
+               viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1" stroke-linecap="round" stroke-linejoin="round">
+            
+            
+          </svg>
+          <span>Ananthu S</span>
+        </div>
+
+        <div class="profile-badge">
+          <strong>7+</strong>
+          Languages
+        </div>
+      </div>
+
+      
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     ABOUT
+══════════════════════════════════════ -->
+<section id="about">
+  <h2 class="section-title reveal">Who I Am.</h2>
+
+  <div class="about-layout">
+    <div class="about-bio reveal">
+      <p>
+        I'm <strong>ANANTHU</strong> — a developer based in Trivandrum .
+        I love crafting clean, efficient solutions and turning ideas into
+        functional, well-structured code.
+      </p>
+      <p>
+        With experience across multiple programming languages and environments,
+        I enjoy working on both front-end interfaces and back-end logic.
+        My work is driven by curiosity and a constant desire to build
+        things that matter.
+      </p>
+      <p>
+        When I'm not coding, you'll find me exploring new tech,
+        contributing to open-source, or sipping strong coffee.
+      </p>
+    </div>
+
+    <div class="stats-grid stagger">
+      <div class="stat-box">
+        <div class="stat-num" data-count="7">0</div>
+        <div class="stat-label">Languages</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" data-count="10">0</div>
+        <div class="stat-label">Projects</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num" data-count="2">0</div>
+        <div class="stat-label">Years Exp.</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">∞</div>
+        <div class="stat-label">Bugs Fixed</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     TECH STACK
+══════════════════════════════════════ -->
+<section id="tech">
+  <h2 class="section-title reveal">Tech Stack.</h2>
+
+  <div class="tech-grid stagger">
+
+    <div class="tech-card">
+      <span class="t-icon">🌐</span>
+      <div class="t-name">HTML</div>
+      <div class="t-dots">
+        <span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span>
+      </div>
+    </div>
+
+    <div class="tech-card">
+      <span class="t-icon">🎨</span>
+      <div class="t-name">CSS</div>
+      <div class="t-dots">
+        <span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span>
+      </div>
+    </div>
+
+    <div class="tech-card">
+      <span class="t-icon">⚡</span>
+      <div class="t-name">JavaScript</div>
+      <div class="t-dots">
+        <span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span>
+      </div>
+    </div>
+
+    <div class="tech-card">
+      <span class="t-icon">🐍</span>
+      <div class="t-name">Python</div>
+      <div class="t-dots">
+        <span class="on"></span><span class="on"></span><span class="on"></span><span class="on"></span><span></span>
+      </div>
+    </div>
+
+    <div class="tech-card">
+      <span class="t-icon">🐘</span>
+      <div class="t-name">PHP</div>
+      <div class="t-dots">
+        <span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span>
+      </div>
+    </div>
+
+    <div class="tech-card">
+      <span class="t-icon">🔧</span>
+      <div class="t-name">C</div>
+      <div class="t-dots">
+        <span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span>
+      </div>
+    </div>
+
+    <div class="tech-card">
+      <span class="t-icon">⚙️</span>
+      <div class="t-name">C++</div>
+      <div class="t-dots">
+        <span class="on"></span><span class="on"></span><span class="on"></span><span></span><span></span>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     REACH ME
+══════════════════════════════════════ -->
+<section id="contact">
+  <h2 class="section-title reveal">Reach Me.</h2>
+
+  <div class="contact-layout">
+    <div class="contact-intro reveal">
+      <p>
+        Have a project in mind, a question to ask, or just want to say hello?
+        My inbox is always open — I'll get back to you as soon as I can.
+      </p>
+    </div>
+
+    <div class="contact-list stagger">
+
+      <a href="mailto:ananthus2002@gmail.com" class="contact-row">
+        <div class="c-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17"
+               viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect width="20" height="16" x="2" y="4" rx="2"/>
+            <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+          </svg>
+        </div>
+        <div class="c-detail">
+          <div class="c-label">Gmail</div>
+          <div class="c-value">ananthus2002@gmail.com</div>
+        </div>
+        <span class="c-arrow">→</span>
+      </a>
+
+      <a href="tel:+91 97448034XX" class="contact-row">
+        <div class="c-icon">
+          <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17"
+               viewBox="0 0 24 24" fill="none" stroke="currentColor"
+               stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.72 12 19.79 19.79 0 0 1 1.63 3.37 2 2 0 0 1 3.6 1.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 8.73a16 16 0 0 0 6.37 6.37l1.12-.96a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+        </div>
+        <div class="c-detail">
+          <div class="c-label">Phone</div>
+          <div class="c-value">+91 97448034XX</div>
+        </div>
+        <span class="c-arrow">→</span>
+      </a>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════
+     FOOTER
+══════════════════════════════════════ -->
+<footer>
+  <span class="footer-copy">© 2025 ANANTHU S . All rights reserved.</span>
+  <span class="footer-right">Built with HTML &amp; CSS</span>
+</footer>
+
+
+<!-- ══════════════════════════════════════
+     SCRIPTS
+══════════════════════════════════════ -->
+<script>
+/* ─────────────────────────────────────
+   CUSTOM CURSOR
+───────────────────────────────────── */
+const cur  = document.getElementById('cursor');
+const ring = document.getElementById('cursor-ring');
+let mx=0,my=0, rx=0,ry=0;
+
+document.addEventListener('mousemove', e => {
+  mx = e.clientX; my = e.clientY;
+  cur.style.left = mx + 'px';
+  cur.style.top  = my + 'px';
+});
+
+// ring follows with lag
+(function animRing(){
+  rx += (mx - rx) * 0.12;
+  ry += (my - ry) * 0.12;
+  ring.style.left = rx + 'px';
+  ring.style.top  = ry + 'px';
+  requestAnimationFrame(animRing);
+})();
+
+// hover state
+document.querySelectorAll('a,button,.tech-card,.stat-box,.contact-row').forEach(el => {
+  el.addEventListener('mouseenter', () => document.body.classList.add('hovering'));
+  el.addEventListener('mouseleave', () => document.body.classList.remove('hovering'));
+});
+
+
+/* ─────────────────────────────────────
+   PARTICLE CANVAS
+───────────────────────────────────── */
+const canvas = document.getElementById('particle-canvas');
+const ctx    = canvas.getContext('2d');
+let W, H, particles = [];
+
+function resize(){
+  W = canvas.width  = window.innerWidth;
+  H = canvas.height = window.innerHeight;
+}
+resize();
+window.addEventListener('resize', resize);
+
+class Particle {
+  constructor(){
+    this.reset();
+  }
+  reset(){
+    this.x  = Math.random() * W;
+    this.y  = Math.random() * H;
+    this.vx = (Math.random() - .5) * .4;
+    this.vy = (Math.random() - .5) * .4;
+    this.r  = Math.random() * 1.2 + .3;
+    this.a  = Math.random() * .5 + .1;
+  }
+  update(){
+    this.x += this.vx;
+    this.y += this.vy;
+    if(this.x < 0 || this.x > W || this.y < 0 || this.y > H) this.reset();
+  }
+  draw(){
+    ctx.beginPath();
+    ctx.arc(this.x, this.y, this.r, 0, Math.PI*2);
+    ctx.fillStyle = `rgba(200,200,200,${this.a})`;
+    ctx.fill();
+  }
+}
+
+const PARTICLE_COUNT = 90;
+for(let i=0;i<PARTICLE_COUNT;i++) particles.push(new Particle());
+
+// draw connecting lines
+function drawLines(){
+  for(let i=0;i<particles.length;i++){
+    for(let j=i+1;j<particles.length;j++){
+      const dx = particles[i].x - particles[j].x;
+      const dy = particles[i].y - particles[j].y;
+      const dist = Math.sqrt(dx*dx + dy*dy);
+      if(dist < 120){
+        ctx.beginPath();
+        ctx.strokeStyle = `rgba(180,180,180,${(1 - dist/120) * 0.12})`;
+        ctx.lineWidth = .5;
+        ctx.moveTo(particles[i].x, particles[i].y);
+        ctx.lineTo(particles[j].x, particles[j].y);
+        ctx.stroke();
+      }
+    }
+  }
+}
+
+function animParticles(){
+  ctx.clearRect(0,0,W,H);
+  particles.forEach(p => { p.update(); p.draw(); });
+  drawLines();
+  requestAnimationFrame(animParticles);
+}
+animParticles();
+
+
+/* ─────────────────────────────────────
+   TYPEWRITER
+───────────────────────────────────── */
+const roles = [
+  'Full-Stack Developer',
+  'Python Programmer',
+  'Problem Solver',
+  'C / C++ Developer',
+  'Web Developer'
+];
+let ri=0, ci=0, deleting=false;
+const tw = document.getElementById('typewriter-text');
+
+function typewrite(){
+  const word = roles[ri];
+  if(!deleting){
+    tw.textContent = word.slice(0, ++ci);
+    if(ci === word.length){ deleting=true; setTimeout(typewrite, 1800); return; }
+  } else {
+    tw.textContent = word.slice(0, --ci);
+    if(ci === 0){ deleting=false; ri=(ri+1)%roles.length; }
+  }
+  setTimeout(typewrite, deleting ? 55 : 90);
+}
+typewrite();
+
+
+/* ─────────────────────────────────────
+   SCROLL PROGRESS BAR
+───────────────────────────────────── */
+const prog = document.getElementById('progress');
+window.addEventListener('scroll', () => {
+  const pct = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+  prog.style.width = pct + '%';
+});
+
+
+/* ─────────────────────────────────────
+   ACTIVE NAV + INTERSECTION REVEAL
+───────────────────────────────────── */
+const sections = document.querySelectorAll('section[id]');
+const navAs    = document.querySelectorAll('.nav-links a');
+
+const navObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting){
+      navAs.forEach(a => a.classList.remove('active'));
+      const a = document.querySelector(`.nav-links a[href="#${e.target.id}"]`);
+      if(a) a.classList.add('active');
+    }
+  });
+}, { threshold: 0.4 });
+sections.forEach(s => navObs.observe(s));
+
+// reveal on scroll
+const revEls = document.querySelectorAll('.reveal,.stagger');
+const revObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting){
+      e.target.classList.add('visible');
+      revObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.12 });
+revEls.forEach(el => revObs.observe(el));
+
+
+/* ─────────────────────────────────────
+   COUNT-UP NUMBERS
+───────────────────────────────────── */
+function countUp(el, target, duration){
+  let start = 0;
+  const step = target / (duration / 16);
+  const timer = setInterval(() => {
+    start = Math.min(start + step, target);
+    el.textContent = Math.floor(start) + (target > 5 ? '+' : '+');
+    if(start >= target) clearInterval(timer);
+  }, 16);
+}
+
+const countObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if(e.isIntersecting){
+      e.target.querySelectorAll('[data-count]').forEach(el => {
+        countUp(el, parseInt(el.dataset.count), 1200);
+      });
+      countObs.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.3 });
+document.querySelectorAll('.stats-grid').forEach(g => countObs.observe(g));
+
+
+/* ─────────────────────────────────────
+   MOBILE MENU
+───────────────────────────────────── */
+function toggleMenu(){
+  document.getElementById('mobileMenu').classList.toggle('open');
+}
+function closeMenu(){
+  document.getElementById('mobileMenu').classList.remove('open');
+}
+</script>
+
+</body>
+</html>
